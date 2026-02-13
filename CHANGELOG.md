@@ -52,5 +52,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Validación de configuración YAML
 - Manejo seguro de errores y excepciones
 
-[Unreleased]: https://github.com/TU_USUARIO/ntbk-security/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/TU_USUARIO/ntbk-security/releases/tag/v1.0.0
+[Unreleased]: https://github.com/diegosvart/ntbk-security/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/diegosvart/ntbk-security/releases/tag/v1.0.0
