@@ -1,0 +1,12 @@
+connectivity:
+  test_hosts: ["8.8.8.8", "1.1.1.1"]
+  max_latency_ms: 100
+
+security:
+  suspicious_ports: [4444, 5555, 6666, 31337, 1337, 8888, 9999]  # Puertos comúnmente usados por malware
+  high_cpu_threshold: 80
+  high_network_threshold: 10485760  # 10 MB/s
+
+report:
+  output_dir: "reports"
+  auto_open: true
